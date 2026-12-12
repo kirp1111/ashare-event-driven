@@ -1,0 +1,18 @@
+{
+  "schema_version": 2,
+  "versions": [
+    {
+      "strategy": "EVENT",
+      "version": "2026-12-13",
+      "status": "research",
+      "directory": "prompts/event/snapshot-2026-12-13",
+      "prompt_sha256": "a244466dcf1c107b316eceb46afebddc1670d049dc9236fe51385bf5f4d41a87",
+      "ciphertext_sha256": "0f119c813ef1e9391cdcf50e05f1026ab5eb5ec60e92a56dfc7faca93c74388c"
+    }
+  ],
+  "current_versions": {
+    "EVENT": "2026-12-13"
+  },
+  "current_prompt_version": "2026-12-13",
+  "baseline_version": "2026-12-13"
+}
