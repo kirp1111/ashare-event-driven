@@ -8,11 +8,19 @@
       "directory": "prompts/event/snapshot-2026-12-13",
       "prompt_sha256": "a244466dcf1c107b316eceb46afebddc1670d049dc9236fe51385bf5f4d41a87",
       "ciphertext_sha256": "0f119c813ef1e9391cdcf50e05f1026ab5eb5ec60e92a56dfc7faca93c74388c"
+    },
+    {
+      "strategy": "EVENT",
+      "version": "4.3.2",
+      "status": "frozen_research",
+      "directory": "prompts/event/v4.3.2",
+      "prompt_sha256": "da6841dbec7deab90539d7c4a16be46b5ad03263ec3c6377ea1fb0661270fae1",
+      "ciphertext_sha256": "b65028306ff438d0eaa69072c3fb7764ed357d61c28e2cdb0416ae6cc0c1b66b"
     }
   ],
   "current_versions": {
-    "EVENT": "2026-12-13"
+    "EVENT": "4.3.2"
   },
-  "current_prompt_version": "2026-12-13",
+  "current_prompt_version": "4.3.2",
   "baseline_version": "2026-12-13"
 }

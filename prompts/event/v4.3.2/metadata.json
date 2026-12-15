@@ -1,0 +1,16 @@
+{
+  "strategy": "EVENT",
+  "version": "4.3.2",
+  "status": "frozen_research",
+  "prompt_sha256": "da6841dbec7deab90539d7c4a16be46b5ad03263ec3c6377ea1fb0661270fae1",
+  "ciphertext_sha256": "b65028306ff438d0eaa69072c3fb7764ed357d61c28e2cdb0416ae6cc0c1b66b",
+  "parent_version": "2026-12-13",
+  "algorithm": "AES-256-GCM",
+  "sealed_on": "2026-12-15",
+  "source": "V4.3.2 独立提示词冻结版",
+  "title": "重大事件驱动",
+  "stage": "公告与后续交易",
+  "change": "更新研究提示词与验证口径，保留历史版本和执行基线。",
+  "same_input_replay": "not_run",
+  "deployment": "archive_only"
+}

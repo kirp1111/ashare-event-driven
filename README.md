@@ -4,7 +4,10 @@
 
 | 版本或快照日 | 状态 | 文件 |
 |---|---|---|
+| V4.3.2 | 冻结测试版，默认导出 | [密文](prompts/event/v4.3.2/prompt.enc) · [元数据](prompts/event/v4.3.2/metadata.json) |
 | 2026-12-13 | 研究快照 | [密文](prompts/event/snapshot-2026-12-13/prompt.enc) · [元数据](prompts/event/snapshot-2026-12-13/metadata.json) |
+
+V4.3.2 沿用本次研究的统一版本号。此次归档保留旧版与基线，不变更执行程序或定时任务。
 
 ## 项目范围
 
